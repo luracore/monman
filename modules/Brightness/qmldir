@@ -1,0 +1,4 @@
+module Brightness
+BrightnessControl 1.0 BrightnessControl.qml
+Displays 1.0 Displays.qml
+Panel 1.0 Panel.qml

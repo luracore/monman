@@ -1,0 +1,12 @@
+module ui
+CommandRunner 1.0 CommandRunner.qml
+PanelButton 1.0 PanelButton.qml
+PanelChips 1.0 PanelChips.qml
+PanelDivider 1.0 PanelDivider.qml
+PanelError 1.0 PanelError.qml
+PanelField 1.0 PanelField.qml
+PanelIconButton 1.0 PanelIconButton.qml
+PanelSlider 1.0 PanelSlider.qml
+PanelSurface 1.0 PanelSurface.qml
+PanelSwitch 1.0 PanelSwitch.qml
+PanelTitle 1.0 PanelTitle.qml
